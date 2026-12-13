@@ -1,0 +1,5 @@
+data/*
+*.pt
+.venv/
+outputs/
+runs/
