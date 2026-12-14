@@ -3,3 +3,4 @@ data/*
 .venv/
 outputs/
 runs/
+PLAN.md
